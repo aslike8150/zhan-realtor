@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T00:30:02.377Z",
+  "syncedAt": "2026-12-05T00:30:02.428Z",
   "agentId": "TD1171",
   "agentName": "詹衒志",
   "listings": [
@@ -325,8 +325,8 @@
       "district": "中西區",
       "type": "大樓",
       "ping": 122.23,
-      "price": 4399,
-      "priceDown": 0,
+      "price": 3980,
+      "priceDown": 419,
       "bedroom": 3,
       "livingroom": 3,
       "bathroom": 3,
@@ -542,6 +542,21 @@
       "bathroom": 4,
       "photo": "https://img.twhg.com.tw/admin/images/OB01/TD52/TD0253767310648132806b0d08efd2ed1.jpg",
       "href": "https://www.twhg.com.tw/buy/TD02537673"
+    },
+    {
+      "oid": "TD02537672",
+      "name": "麻豆滿築｜全新邊間三車別墅",
+      "city": "台南市",
+      "district": "麻豆區",
+      "type": "透天別墅",
+      "ping": 128.56,
+      "price": 3288,
+      "priceDown": 0,
+      "bedroom": 4,
+      "livingroom": 2,
+      "bathroom": 4,
+      "photo": "https://img.twhg.com.tw/admin/images/OB01/TD52/TD025376728064738916b0fb2a7ee4c5.jpg",
+      "href": "https://www.twhg.com.tw/buy/TD02537672"
     }
   ]
 }
